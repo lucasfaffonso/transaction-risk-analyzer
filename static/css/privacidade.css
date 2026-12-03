@@ -1,0 +1,90 @@
+/* TRA: privacidade visual v1 */
+.acoes-privacidade { display:flex; align-items:center; justify-content:flex-end; gap:8px; flex-wrap:wrap; }
+.botao-privacidade {
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  min-height:42px; padding:9px 12px; border:1px solid var(--borda);
+  border-radius:6px; background:var(--superficie); color:var(--texto);
+  font-size:.85rem; font-weight:500; cursor:pointer; white-space:nowrap;
+}
+.botao-privacidade:hover { background:var(--cinza-claro); }
+.botao-privacidade:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+.botao-privacidade svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0; }
+.botao-privacidade .priv-olho-fechado, .botao-privacidade[aria-pressed="true"] .priv-olho { display:none; }
+.botao-privacidade[aria-pressed="true"] .priv-olho-fechado { display:block; }
+.privacidade-ativa #aplicacao input[data-entrada-privada] {
+  -webkit-text-security: disc;
+}
+@supports not (-webkit-text-security: disc) {
+  .privacidade-ativa #aplicacao input[data-entrada-privada]:not(:placeholder-shown) {
+    color:transparent; caret-color:var(--texto); text-shadow:none;
+  }
+}
+@media(max-width:600px) {
+  .painel-topo .acoes-privacidade { width:100%; justify-content:stretch; }
+  .painel-topo .acoes-privacidade > button { flex:1; width:auto; }
+  .modal-cabecalho { gap:8px; flex-wrap:wrap; }
+  .modal-cabecalho .acoes-privacidade { margin-left:auto; }
+}
+
+
+/* TRA: privacidade visual v2 */
+.painel-topo .acoes-privacidade > .botao-privacidade,
+.modal-cabecalho .acoes-privacidade > .botao-privacidade {
+  flex: 0 0 42px; width:42px; height:42px; min-height:42px;
+  padding:0; gap:0;
+}
+.botao-privacidade svg { width:20px; height:20px; }
+.modal-cabecalho .acoes-privacidade > .botao-privacidade {
+  flex-basis:35px; width:35px; height:35px; min-height:35px;
+}
+@media(max-width:600px) {
+  .painel-topo .acoes-privacidade { justify-content:flex-end; }
+  .painel-topo .acoes-privacidade > .botao-sair { flex:1; }
+}
+
+
+/* TRA: privacidade visual v3 - rolagem */
+/* Cabeçalho do painel acompanha a rolagem; fica abaixo do modal. */
+#aplicacao > .painel-topo {
+  position: sticky;
+  top: 8px;
+  z-index: 20;
+  padding: 12px 18px;
+  gap: 12px;
+  background: var(--superficie);
+  align-items: center;
+}
+#aplicacao > .painel-topo > div:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#aplicacao > .painel-topo .acoes-privacidade { flex-shrink: 0; }
+/* Mantém também o controle acessível ao rolar dentro dos detalhes. */
+.modal-card > .modal-cabecalho {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--superficie);
+  border-radius: 11px 11px 0 0;
+  align-items: center;
+}
+@media (max-width: 600px) {
+  #aplicacao > .painel-topo {
+    flex-direction: row;
+    padding: 10px 12px;
+    gap: 8px;
+    top: 4px;
+  }
+  #aplicacao > .painel-topo h2 { font-size: 1rem; }
+  #aplicacao > .painel-topo .acoes-privacidade {
+    width: auto;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  #aplicacao > .painel-topo .acoes-privacidade > .botao-sair {
+    width: auto;
+    flex: 0 0 auto;
+    padding: 9px 12px;
+  }
+}
+

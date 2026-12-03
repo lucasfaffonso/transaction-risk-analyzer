@@ -31,3 +31,17 @@ dist/
 .DS_Store
 Thumbs.db
 *.log
+
+# Backups locais (podem conter dados sensíveis)
+backup*/
+*.bak
+*.backup-*.css
+
+# Outros bancos locais e backups de arquivos
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.zip

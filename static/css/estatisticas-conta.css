@@ -1,0 +1,77 @@
+/* =========================================================
+   ESTATÍSTICAS
+   ========================================================= */
+
+.estatistica-secao {
+  margin-top: 28px;
+}
+
+.estatistica-secao:first-of-type {
+  margin-top: 22px;
+}
+
+.estatistica-secao h4 {
+  margin-bottom: 12px;
+}
+
+.estatisticas-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.estatistica-card {
+  min-height: 95px;
+  padding: 16px;
+
+  background: var(--superficie-secundaria);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+.estatistica-card span {
+  display: block;
+  margin-bottom: 8px;
+
+  color: var(--texto-secundario);
+  font-size: 0.82rem;
+}
+
+.estatistica-card strong {
+  font-size: 1.2rem;
+}
+
+
+/* =========================================================
+   DADOS DA CONTA
+   ========================================================= */
+
+.dados-conta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+
+  margin-top: 20px;
+}
+
+.dado-conta {
+  padding: 16px;
+
+  background: var(--superficie-secundaria);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+.dado-conta span {
+  display: block;
+  margin-bottom: 5px;
+
+  color: var(--texto-secundario);
+  font-size: 0.82rem;
+}
+
+.dado-conta strong {
+  word-break: break-word;
+}
+
+

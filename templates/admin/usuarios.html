@@ -42,6 +42,18 @@
     </div>
 
 
+    <div class="paginacao-mvp" id="usuarios_paginacao">
+      <label>Registros por página
+        <select id="usuarios_pag_tamanho"><option selected>10</option><option>25</option><option>50</option><option>100</option></select>
+      </label>
+      <span id="usuarios_pag_info" role="status" aria-live="polite">Carregando...</span>
+      <div class="paginacao-mvp-botoes">
+        <button type="button" id="usuarios_pag_anterior" disabled>Anterior</button>
+        <span id="usuarios_pag_numero">1 / 1</span>
+        <button type="button" id="usuarios_pag_proximo" disabled>Próxima</button>
+      </div>
+    </div>
+
     <p
       id="admin_nenhum_usuario"
       class="texto-vazio"

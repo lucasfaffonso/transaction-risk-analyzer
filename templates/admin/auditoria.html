@@ -1,0 +1,22 @@
+<section id="admin_auditoria" class="secao-admin oculto">
+  <div class="card-dashboard tra-audit-card">
+    <div class="tra-audit-cabecalho">
+      <div>
+        <h3>Histórico de auditoria</h3>
+        <p class="texto-secundario">Acompanhe as decisões e operações registradas no sistema.</p>
+      </div>
+      <button type="button" id="tra_auditoria_atualizar" class="botao-detalhes tra-audit-atualizar">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 8a7 7 0 0 1 12-2l2 3M4 15l2 3a7 7 0 0 0 12-2"/></svg>
+        Atualizar
+      </button>
+    </div>
+    <div class="tabela-container tra-auditoria-tabela">
+      <table>
+        <colgroup><col class="tra-audit-col-data"><col class="tra-audit-col-pessoa"><col class="tra-audit-col-acao"><col class="tra-audit-col-registro"><col></colgroup>
+        <thead><tr><th scope="col">Data e hora</th><th scope="col">Responsável</th><th scope="col">Ação</th><th scope="col">Registro</th><th scope="col">Detalhe / justificativa</th></tr></thead>
+        <tbody id="tra_auditoria_lista"></tbody>
+      </table>
+    </div>
+    <div class="paginacao-mvp"><label>Registros por página <select id="auditoria_pag_tamanho"><option selected>10</option><option>25</option><option>50</option><option>100</option></select></label><span id="auditoria_pag_info" role="status"></span><div class="paginacao-mvp-botoes"><button type="button" id="auditoria_pag_anterior" disabled>Anterior</button><span id="auditoria_pag_numero">1 / 1</span><button type="button" id="auditoria_pag_proximo" disabled>Próxima</button></div></div>
+  </div>
+</section>

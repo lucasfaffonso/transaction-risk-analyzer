@@ -1,0 +1,78 @@
+/* TRA: visualizacao de senha v1 */
+.auth-card .campo-senha-visivel {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+.auth-card .campo-senha-visivel input {
+  display: block;
+  width: 100%;
+  padding-right: 44px;
+}
+.auth-card .campo-senha-visivel input::-ms-reveal,
+.auth-card .campo-senha-visivel input::-ms-clear {
+  display: none;
+}
+.auth-card .alternar-senha {
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 39px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #777;
+  cursor: pointer;
+}
+.auth-card .alternar-senha:hover { color: #222; }
+.auth-card .alternar-senha:focus-visible {
+  outline: 2px solid #555;
+  outline-offset: -3px;
+}
+.auth-card .alternar-senha svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.auth-card .alternar-senha .icone-olho-fechado,
+.auth-card .alternar-senha[aria-pressed="true"] .icone-olho { display: none; }
+.auth-card .alternar-senha[aria-pressed="true"] .icone-olho-fechado { display: block; }
+#form_login > .botao-principal[type="submit"] {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+#form_cadastro > .form-botao-largo {
+  display: flex;
+  justify-content: center;
+}
+
+
+/* TRA: botoes de autenticacao maiores v1 */
+#form_login > .botao-principal[type="submit"],
+#form_cadastro > .form-botao-largo > .botao-principal[type="submit"] {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 24px;
+  margin-inline: auto;
+  font-size: 15px;
+}
+#form_cadastro > .form-botao-largo {
+  display: flex;
+  justify-content: center;
+}
+
+

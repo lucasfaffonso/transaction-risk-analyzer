@@ -1,0 +1,153 @@
+/* =========================================================
+   RESPONSIVIDADE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .resumo-conta {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .estatisticas-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .filtros-transacoes {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .campo-filtro-busca {
+    grid-column: 1 / -1;
+  }
+
+}
+
+
+@media (max-width: 700px) {
+
+  .container {
+    width: min(
+      100% - 20px,
+      1200px
+    );
+
+    margin: 20px auto;
+  }
+
+  .marca {
+    width: calc(100% - 20px);
+    padding: 18px 0;
+  }
+
+  .marca h1 {
+    font-size: 1.25rem;
+  }
+
+  .marca p {
+    font-size: 0.82rem;
+  }
+
+
+  .auth-card,
+  .card-dashboard {
+    padding: 20px;
+  }
+
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campo-largo,
+  .form-botao-largo {
+    grid-column: auto;
+  }
+
+
+  .painel-topo {
+    align-items: flex-start;
+  }
+
+
+  .resumo-conta {
+    grid-template-columns: 1fr;
+  }
+
+
+  .resultado-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .estatisticas-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+
+  .dados-conta {
+    grid-template-columns: 1fr;
+  }
+
+
+  .filtros-transacoes {
+    grid-template-columns: 1fr;
+  }
+
+  .campo-filtro-busca {
+    grid-column: auto;
+  }
+
+
+  .detalhes-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  body {
+    font-size: 14px;
+  }
+
+
+  .auth-card {
+    margin: 20px auto;
+  }
+
+
+  .painel-topo {
+    flex-direction: column;
+  }
+
+  .botao-sair {
+    width: 100%;
+  }
+
+
+  .estatisticas-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .trocar-tela {
+    flex-direction: column;
+  }
+
+
+  .modal-overlay {
+    padding: 10px;
+  }
+
+  .modal-cabecalho,
+  .modal-conteudo {
+    padding: 16px;
+  }
+
+}
+

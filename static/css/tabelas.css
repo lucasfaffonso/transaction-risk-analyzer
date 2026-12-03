@@ -1,0 +1,176 @@
+/* =========================================================
+   TABELAS
+   ========================================================= */
+
+.tabela-container {
+  width: 100%;
+  overflow-x: auto;
+
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  min-width: 850px;
+
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+thead {
+  background: var(--superficie-secundaria);
+}
+
+th,
+td {
+  padding: 12px 13px;
+
+  text-align: left;
+  white-space: nowrap;
+
+  border-bottom: 1px solid var(--borda);
+}
+
+th {
+  color: var(--texto-secundario);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+td {
+  font-size: 0.87rem;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr:hover {
+  background: #fafafa;
+}
+
+.texto-vazio {
+  margin-top: 18px;
+
+  color: var(--texto-secundario);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+
+/* =========================================================
+   BADGES
+   ========================================================= */
+
+.badge-origem {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 4px 8px;
+
+  border-radius: 20px;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.badge-web {
+  color: #505050;
+  background: #eeeeee;
+}
+
+.badge-api {
+  color: var(--info);
+  background: var(--info-fundo);
+}
+
+.status-ativa,
+.status-inativa {
+  display: inline-flex;
+  padding: 4px 8px;
+
+  border-radius: 20px;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.status-ativa {
+  color: var(--sucesso);
+  background: var(--sucesso-fundo);
+}
+
+.status-inativa {
+  color: var(--perigo);
+  background: var(--perigo-fundo);
+}
+
+
+/* =========================================================
+   BOTÕES DE TABELA
+   ========================================================= */
+
+.acoes-transacao {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.botao-detalhes,
+.botao-aprovar,
+.botao-bloquear,
+.botao-remover,
+.botao-ativar,
+.botao-desativar {
+  padding: 6px 10px;
+
+  background: #ffffff;
+
+  border: 1px solid var(--borda-forte);
+  border-radius: 6px;
+
+  font-size: 0.78rem;
+  font-weight: 600;
+
+  transition:
+    background var(--transicao),
+    border-color var(--transicao);
+}
+
+.botao-detalhes:hover {
+  background: var(--cinza-claro);
+}
+
+.botao-aprovar,
+.botao-ativar {
+  color: var(--sucesso);
+  border-color: #b8d8c1;
+}
+
+.botao-aprovar:hover,
+.botao-ativar:hover {
+  background: var(--sucesso-fundo);
+}
+
+.botao-bloquear,
+.botao-remover,
+.botao-desativar {
+  color: var(--perigo);
+  border-color: #e0bbbb;
+}
+
+.botao-bloquear:hover,
+.botao-remover:hover,
+.botao-desativar:hover {
+  background: var(--perigo-fundo);
+}
+
+.texto-revisado {
+  color: var(--texto-secundario);
+  font-size: 0.78rem;
+}
+
+

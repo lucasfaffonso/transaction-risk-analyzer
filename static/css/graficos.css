@@ -1,0 +1,22 @@
+/* TRA: estatisticas dashboard v1 */
+.tra-stats-controls {display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:20px 0 24px;}
+.tra-stats-controls label {font-weight:600; margin:0;}
+.tra-stats-controls select {width:auto; min-width:175px; max-width:100%;}
+.tra-stats-estado {font-size:13px; color:#666;}
+.tra-stats-graficos {display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:16px; margin:24px 0;}
+.tra-stats-grafico {min-width:0; border:1px solid #ddd; border-radius:8px; padding:16px; background:#fff;}
+.tra-stats-grafico h4 {margin:0 0 8px;}
+.tra-stats-grafico p {font-size:12px; margin:6px 0;}
+.tra-stats-evolucao svg {width:100%; height:auto; display:block; overflow:visible;}
+.tra-stats-legenda {display:flex; flex-wrap:wrap; gap:12px; font-size:12px; color:#555;}
+.tra-stats-chave::before {content:""; display:inline-block; width:13px; height:3px; vertical-align:middle; background:#222; margin-right:5px;}
+.tra-stats-chave-risco::before {background:#b45309;}
+.tra-stats-riscos {display:grid; gap:12px; margin:18px 0;}
+.tra-stats-risco-linha {display:grid; gap:4px;}
+.tra-stats-risco-label {display:flex; justify-content:space-between; gap:8px; font-size:13px;}
+.tra-stats-trilho {background:#eee; height:8px; border-radius:4px; overflow:hidden;}
+.tra-stats-barra {height:100%; border-radius:4px;}
+.tra-stats-taxa {border-top:1px solid #ddd; padding-top:12px; display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:13px;}
+.tra-stats-taxa strong {font-size:22px; color:#222;}
+@media(max-width:760px){.tra-stats-graficos {grid-template-columns:minmax(0,1fr);}.tra-stats-controls select {flex:1;}.tra-stats-grafico {padding:12px;}}
+

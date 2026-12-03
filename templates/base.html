@@ -15,10 +15,20 @@
     {% endblock %}
   </title>
 
-  <link
-    rel="stylesheet"
-    href="{{ url_for('static', filename='css/style.css') }}"
-  >
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/formularios.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/painel.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tabelas.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/estatisticas-conta.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/modais.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/responsividade.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tabelas-compactas.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/autenticacao.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/privacidade.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/auditoria-revisao.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/filtros.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/graficos.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/sessoes.css') }}">
 
   {% block head %}{% endblock %}
 </head>
@@ -35,9 +45,6 @@
     <div class="marca">
       <h1>Transaction Risk Analyzer</h1>
 
-      <p>
-        Plataforma de análise de risco para identificação de transações potencialmente fraudulentas
-      </p>
     </div>
 
   </header>

@@ -32,6 +32,8 @@
       Transações
     </button>
 
+    <button type="button" class="menu-painel-item" data-secao-admin="admin_revisao">Revisão</button>
+    <button type="button" class="menu-painel-item" data-secao-admin="admin_auditoria">Auditoria</button>
     <button
       type="button"
       class="menu-painel-item"
@@ -60,5 +62,16 @@
   {% include "admin/risco.html" %}
 
   {% include "admin/estatisticas.html" %}
+  {% include "admin/auditoria.html" %}
+  <dialog id="tra_revisao_dialog" class="tra-dialog" aria-labelledby="tra_revisao_titulo">
+    <form id="tra_revisao_form">
+      <h3 id="tra_revisao_titulo">Revisar transação</h3>
+      <p class="texto-secundario">A decisão e a justificativa serão registradas na auditoria. Não inclua dados pessoais.</p>
+      <label for="tra_revisao_justificativa">Justificativa</label>
+      <textarea id="tra_revisao_justificativa" rows="4" minlength="3" maxlength="500" required></textarea>
+      <p id="tra_revisao_erro" role="alert"></p>
+      <div class="tra-dialog-acoes"><button type="button" id="tra_revisao_cancelar">Cancelar</button><button type="submit" id="tra_revisao_confirmar">Confirmar</button></div>
+    </form>
+  </dialog>
 
 </section>

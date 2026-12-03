@@ -1,0 +1,41 @@
+﻿volume;operacao;escopo;registros_esperados;repeticoes;mediana_ms;p95_ms;media_ms;max_ms
+1000;Página inicial admin;admin / 10 por página;1000;20;2,19;3,156;2,566;7,745
+1000;Última página admin;admin / OFFSET alto;1000;20;2,26;4,322;2,661;5,497
+1000;Página inicial lojista;um lojista;100;20;2,72;5,057;3,247;6,705
+1000;Busca por pedido;admin / busca textual;1;20;5,053;6,945;5,499;7,277
+1000;Filtro e ordenação;admin / risco alto;0;20;1,99;3,112;2,223;4,13
+1000;Estatísticas admin;todo histórico;1000;20;3,514;4,027;3,648;4,662
+1000;Estatísticas lojista;um lojista;100;20;2,082;2,986;2,224;3,298
+1000;Auditoria paginada;admin / 10 por página;1000;20;1,778;3,131;2,004;3,554
+1000;Exportação CSV lojista;um lojista / até 10 mil;100;20;3,97;4,611;4,09;5,192
+1000;Análise e persistência;Presenter / sem transporte web;1;20;29,645;38,695;30,732;44,175
+10000;Página inicial admin;admin / 10 por página;10000;20;2,186;3,402;2,351;4,215
+10000;Última página admin;admin / OFFSET alto;10000;20;3,234;4,306;3,375;4,388
+10000;Página inicial lojista;um lojista;1000;20;2,092;2,912;2,214;3,219
+10000;Busca por pedido;admin / busca textual;1;20;33,998;46,44;35,577;48,696
+10000;Filtro e ordenação;admin / risco alto;0;20;7,067;7,564;7,055;7,795
+10000;Estatísticas admin;todo histórico;10000;20;22,298;23,367;22,473;23,585
+10000;Estatísticas lojista;um lojista;1000;20;7,29;7,779;7,314;8,127
+10000;Auditoria paginada;admin / 10 por página;10000;20;3,029;3,923;3,165;4,116
+10000;Exportação CSV lojista;um lojista / até 10 mil;1000;20;26,835;30,47;27,489;37,404
+10000;Análise e persistência;Presenter / sem transporte web;1;20;32,332;42,362;32,676;42,991
+50000;Página inicial admin;admin / 10 por página;50000;20;3,452;5,967;3,819;6,234
+50000;Última página admin;admin / OFFSET alto;50000;20;8,205;9,804;8,324;10,068
+50000;Página inicial lojista;um lojista;5000;20;2,451;3,041;2,524;3,332
+50000;Busca por pedido;admin / busca textual;1;20;151,906;185,946;159,697;252,815
+50000;Filtro e ordenação;admin / risco alto;0;20;33,945;35,448;34,105;36,027
+50000;Estatísticas admin;todo histórico;50000;20;126,46;131,306;129,873;194,273
+50000;Estatísticas lojista;um lojista;5000;20;37,49;40,444;37,968;42,733
+50000;Auditoria paginada;admin / 10 por página;50000;20;9,557;13,586;10,203;13,844
+50000;Exportação CSV lojista;um lojista / até 10 mil;5000;20;141,381;147,564;142,552;161,94
+50000;Análise e persistência;Presenter / sem transporte web;1;20;44,386;48,819;44,199;51,121
+100000;Página inicial admin;admin / 10 por página;100000;20;4,318;5,366;4,478;6,253
+100000;Última página admin;admin / OFFSET alto;100000;20;12,058;12,818;12,137;12,821
+100000;Página inicial lojista;um lojista;10000;20;2,553;3,113;2,679;3,399
+100000;Busca por pedido;admin / busca textual;1;20;298,694;333,215;302,765;339,257
+100000;Filtro e ordenação;admin / risco alto;0;20;65,809;67,227;65,777;68,418
+100000;Estatísticas admin;todo histórico;100000;20;259,311;287,552;271,843;499,276
+100000;Estatísticas lojista;um lojista;10000;20;70,795;76,771;71,494;83,572
+100000;Auditoria paginada;admin / 10 por página;100000;20;16,371;16,862;16,404;16,936
+100000;Exportação CSV lojista;um lojista / até 10 mil;10000;20;282,829;293,727;285,621;320,152
+100000;Análise e persistência;Presenter / sem transporte web;1;20;45,05;47,949;45,304;50,048

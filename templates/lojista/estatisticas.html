@@ -14,6 +14,17 @@
     </p>
 
 
+    <div class="tra-stats-controls">
+      <label for="lojista_stats_periodo">Período</label>
+      <select id="lojista_stats_periodo">
+        <option value="todos">Todo o histórico</option>
+        <option value="7">Últimos 7 dias</option>
+        <option value="30">Últimos 30 dias</option>
+        <option value="90">Últimos 90 dias</option>
+      </select>
+      <span id="lojista_stats_estado" class="tra-stats-estado" role="status"></span>
+    </div>
+
     <!-- RESULTADOS -->
 
     <div class="estatistica-secao">
@@ -170,6 +181,22 @@
 
     </div>
 
+
+    <div class="tra-stats-graficos">
+      <section class="tra-stats-grafico">
+        <h4>Evolução das transações</h4>
+        <p id="lojista_stats_intervalo" class="texto-secundario">Últimos 30 dias</p>
+        <div id="lojista_stats_evolucao" class="tra-stats-evolucao"></div>
+        <div class="tra-stats-legenda"><span class="tra-stats-chave">Total</span><span class="tra-stats-chave tra-stats-chave-risco">Risco alto e crítico</span></div>
+        <p id="lojista_stats_resumo" class="texto-secundario"></p>
+      </section>
+      <section class="tra-stats-grafico">
+        <h4>Distribuição de risco</h4>
+        <div id="lojista_stats_riscos" class="tra-stats-riscos"></div>
+        <div class="tra-stats-taxa"><span>Taxa de bloqueio</span><strong id="lojista_stats_taxa">—</strong></div>
+        <p class="texto-secundario">Transações bloqueadas / total do período.</p>
+      </section>
+    </div>
 
     <!-- VALORES -->
 

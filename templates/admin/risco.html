@@ -5,21 +5,25 @@
 
   <div class="card-dashboard">
 
-    <h3>
-      Lista de risco
-    </h3>
-
-    <p class="texto-secundario">
-      Cadastre compradores ou documentos que devem receber
-      pontuação adicional na análise antifraude.
-    </p>
+    <div class="risco-cabecalho">
+      <div>
+        <h3>Lista de risco</h3>
+        <p class="texto-secundario">
+          Cadastre compradores ou documentos que devem receber
+          pontuação adicional na análise antifraude.
+        </p>
+      </div>
+      <button type="button" id="risco_abrir_formulario"
+              class="botao-principal" aria-controls="form_lista_risco"
+              aria-expanded="false">Adicionar à lista</button>
+    </div>
 
 
     <!-- FORMULÁRIO -->
 
     <form
       id="form_lista_risco"
-      class="form-grid"
+      class="form-grid oculto"
     >
 
       <div class="campo campo-largo">
@@ -75,7 +79,7 @@
 
         <input
           type="text"
-          id="risco_documento"
+          id="risco_documento" data-entrada-privada
           maxlength="18"
           inputmode="numeric"
           placeholder="Digite o CPF"
@@ -110,15 +114,13 @@
       </div>
 
 
-      <div class="form-botao-largo">
-
-        <button
-          type="submit"
-          class="botao-principal"
-        >
-          Adicionar à lista
+      <div class="form-botao-largo risco-acoes-formulario">
+        <button type="submit" id="risco_confirmar_adicao" class="botao-principal">
+          Confirmar adição
         </button>
-
+        <button type="button" id="risco_cancelar_adicao" class="botao-sair">
+          Cancelar
+        </button>
       </div>
 
     </form>
@@ -126,7 +128,7 @@
 
     <p
       id="mensagem_lista_risco"
-      class="mensagem"
+      class="mensagem" role="status" aria-live="polite"
     ></p>
 
 
@@ -164,6 +166,18 @@
 
     </div>
 
+
+    <div class="paginacao-mvp" id="risco_paginacao">
+      <label>Registros por página
+        <select id="risco_pag_tamanho"><option selected>10</option><option>25</option><option>50</option><option>100</option></select>
+      </label>
+      <span id="risco_pag_info" role="status" aria-live="polite">Carregando...</span>
+      <div class="paginacao-mvp-botoes">
+        <button type="button" id="risco_pag_anterior" disabled>Anterior</button>
+        <span id="risco_pag_numero">1 / 1</span>
+        <button type="button" id="risco_pag_proximo" disabled>Próxima</button>
+      </div>
+    </div>
 
     <p
       id="lista_risco_vazia"

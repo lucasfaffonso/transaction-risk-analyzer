@@ -1,0 +1,8 @@
+/* TRA: gerenciamento de sessões */
+.tra-sessoes-dialog { position: fixed; inset: 0; margin: auto; width: min(480px, calc(100% - 32px)); max-height: 85vh; overflow: auto; border: 1px solid #ddd; border-radius: 12px; padding: 22px; background: #fff; color: #222; box-shadow: 0 12px 40px #0002; }
+.tra-sessoes-dialog::backdrop { background: #0006; }
+.tra-sessoes-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tra-sessoes-dialog h2 { font-size: 19px; margin: 0; }
+.tra-sessoes-dialog p { font-size: 14px; color: #666; margin: 12px 0; }
+.tra-sessao-item { border-top: 1px solid #ddd; padding: 12px 0; display: grid; gap: 4px; }
+.tra-sessao-item small { color: #666; }

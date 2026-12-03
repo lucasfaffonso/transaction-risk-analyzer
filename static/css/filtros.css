@@ -1,0 +1,40 @@
+/* TRA: filtros avançados e exportação */
+.tra-filtros-avancados { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)) minmax(0,1.45fr) auto; gap:12px; align-items:end; margin:-4px 0 20px; }
+.tra-filtros-avancados input,.tra-filtros-avancados select { min-width:0; width:100%; }
+.tra-acoes-filtros { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.tra-acoes-filtros button { display:inline-flex; gap:6px; align-items:center; justify-content:center; min-height:40px; white-space:nowrap; padding:8px 12px; border:1px solid var(--borda-forte,#ccc); border-radius:7px; color:var(--texto,#222); background:#fff; font-size:.9rem; }
+.tra-acoes-filtros button:hover:not(:disabled) { background:#f5f5f5; }
+.tra-acoes-filtros button:disabled { opacity:.55; cursor:not-allowed; }
+.tra-filtros-aviso { grid-column:1/-1; margin:0; color:var(--texto-secundario,#666); font-size:.85rem; }
+.tra-filtros-aviso:empty { display:none; }
+@media(max-width:1000px) { .tra-filtros-avancados { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { .tra-filtros-avancados { grid-template-columns:1fr; } }
+
+
+/* TRA: filtros recolhíveis v1 */
+.filtros-transacoes.tra-filtros-compactos { display:flex; flex-direction:column; gap:12px; margin-bottom:20px; }
+.tra-filtros-principais { display:flex; align-items:flex-end; gap:12px; flex-wrap:wrap; }
+.tra-filtros-principais .campo-filtro-busca { flex:1 1 280px; min-width:0; }
+.tra-filtros-principais .tra-acoes-filtros { flex:0 1 auto; }
+.tra-filtros-principais .tra-acoes-filtros button { min-height:43px; }
+.tra-filtros-principais .tra-alternar-filtros[aria-expanded="true"] { background:#f5f5f5; border-color:#999; }
+.tra-contagem-filtros { background:#222; color:white; min-width:19px; height:19px; padding:0 5px; border-radius:99px; font-size:11px; line-height:19px; text-align:center; }
+.tra-contagem-filtros[hidden], .tra-filtros-compactos .tra-filtros-avancados[hidden] { display:none !important; }
+.tra-filtro-seta { transition:transform .16s ease; }
+.tra-alternar-filtros[aria-expanded="true"] .tra-filtro-seta { transform:rotate(180deg); }
+.tra-filtros-compactos .tra-filtros-avancados { grid-template-columns:repeat(3,minmax(0,1fr)); margin:0; padding:14px; background:#fafafa; border:1px solid var(--borda,#ddd); border-radius:8px; }
+.tra-filtros-compactos .tra-filtros-avancados:not([hidden]) { animation:tra-filtro-entrada .15s ease-out; }
+@keyframes tra-filtro-entrada { from {opacity:0; transform:translateY(-3px);} to {opacity:1; transform:translateY(0);} }
+@media(max-width:700px) {
+  .tra-filtros-principais .campo-filtro-busca { flex-basis:100%; }
+  .tra-filtros-principais .tra-acoes-filtros { flex:1 1 100%; }
+  .tra-filtros-compactos .tra-filtros-avancados { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:420px) {
+  .tra-filtros-compactos .tra-filtros-avancados { grid-template-columns:1fr; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .tra-filtros-compactos .tra-filtros-avancados:not([hidden]) { animation:none; }
+  .tra-filtro-seta { transition:none; }
+}
+

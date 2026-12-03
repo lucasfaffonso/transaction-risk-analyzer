@@ -1,0 +1,240 @@
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.menu-painel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  margin-bottom: 20px;
+  padding: 5px;
+
+  overflow-x: auto;
+
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.menu-painel-item {
+  flex-shrink: 0;
+
+  padding: 10px 15px;
+
+  color: var(--texto-secundario);
+  background: transparent;
+
+  border: 0;
+  border-radius: 7px;
+
+  font-weight: 600;
+  font-size: 0.9rem;
+
+  transition:
+    background var(--transicao),
+    color var(--transicao);
+}
+
+.menu-painel-item:hover {
+  color: var(--texto);
+  background: var(--cinza-claro);
+}
+
+.menu-painel-item.ativo {
+  color: #ffffff;
+  background: var(--preto);
+}
+
+
+/* =========================================================
+   CARDS / SEÇÕES
+   ========================================================= */
+
+.card-dashboard {
+  padding: 24px;
+
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+}
+
+.card-dashboard > h3 {
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.titulo-dashboard {
+  margin-bottom: 20px;
+}
+
+.titulo-dashboard h3 {
+  font-size: 1.2rem;
+}
+
+.titulo-dashboard p,
+.texto-secundario {
+  margin-top: 5px;
+  color: var(--texto-secundario);
+}
+
+.texto-secundario {
+  margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   RESUMOS
+   ========================================================= */
+
+.resumo-conta {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+
+  margin-top: 20px;
+}
+
+.resumo-item {
+  padding: 18px;
+
+  background: var(--superficie-secundaria);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+.resumo-item span {
+  display: block;
+  margin-bottom: 7px;
+
+  color: var(--texto-secundario);
+  font-size: 0.84rem;
+}
+
+.resumo-item strong {
+  font-size: 1.3rem;
+}
+
+
+/* =========================================================
+   SEPARADOR
+   ========================================================= */
+
+.separador {
+  height: 1px;
+  margin: 26px 0;
+
+  background: var(--borda);
+}
+
+
+/* =========================================================
+   RESULTADO DE ANÁLISE
+   ========================================================= */
+
+.resultado-analise {
+  margin-top: 24px;
+  padding: 20px;
+
+  background: var(--superficie-secundaria);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+.resultado-analise > h4 {
+  margin-bottom: 16px;
+}
+
+.resultado-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.resultado-item {
+  padding: 15px;
+
+  background: #ffffff;
+  border: 1px solid var(--borda);
+  border-radius: 7px;
+}
+
+.resultado-item span {
+  display: block;
+  margin-bottom: 5px;
+
+  color: var(--texto-secundario);
+  font-size: 0.82rem;
+}
+
+.resultado-item strong {
+  font-size: 1.05rem;
+}
+
+.motivos-risco {
+  margin-top: 20px;
+}
+
+.motivos-risco h4 {
+  margin-bottom: 9px;
+}
+
+.motivos-risco ul {
+  padding-left: 20px;
+}
+
+.motivos-risco li {
+  margin: 5px 0;
+  color: var(--texto-secundario);
+}
+
+
+/* =========================================================
+   NÍVEIS DE RISCO
+   ========================================================= */
+
+.risco-baixo {
+  color: var(--sucesso) !important;
+}
+
+.risco-medio {
+  color: var(--alerta) !important;
+}
+
+.risco-alto {
+  color: #bf5c18 !important;
+}
+
+.risco-critico {
+  color: var(--perigo) !important;
+}
+
+.risco-texto {
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FILTROS
+   ========================================================= */
+
+.filtros-transacoes {
+  display: grid;
+  grid-template-columns: 2fr repeat(3, minmax(130px, 1fr));
+  gap: 12px;
+
+  margin-bottom: 20px;
+}
+
+.campo-filtro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo-filtro-busca {
+  min-width: 220px;
+}
+
+

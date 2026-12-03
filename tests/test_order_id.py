@@ -3,7 +3,7 @@ import pytest
 from flask import Flask
 from flask_socketio import SocketIO
 
-import controller as server
+import presenter as server
 
 
 @pytest.fixture
@@ -53,7 +53,7 @@ def aplicacao_socket():
         async_mode="threading",
     )
 
-    server.registrar_controller(
+    server.registrar_presenter(
         app,
         socketio,
     )

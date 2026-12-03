@@ -1,3 +1,4 @@
+<!-- TRA: visualizacao de senha v1 -->
 <section
   id="tela_cadastro"
   class="auth-card cadastro-card oculto"
@@ -140,13 +141,19 @@
         Senha
       </label>
 
-      <input
-        type="password"
-        id="cadastro_senha"
-        minlength="8"
-        autocomplete="new-password"
-        placeholder="Crie uma senha"
-      >
+      <div class="campo-senha-visivel">
+        <input
+          type="password"
+          id="cadastro_senha"
+          minlength="8"
+          autocomplete="new-password"
+          placeholder="Crie uma senha"
+        >
+        <button type="button" class="alternar-senha" aria-controls="cadastro_senha" aria-pressed="false" aria-label="Visualizar senha" title="Mostrar senha">
+          <svg class="icone-olho" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="icone-olho-fechado" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 3 18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.2A10.8 10.8 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3 3.8M6.5 6.5A17 17 0 0 0 2 12s3.5 7 10 7a10.8 10.8 0 0 0 4.5-1"/></svg>
+        </button>
+      </div>
 
       <span
         class="erro"
@@ -162,13 +169,19 @@
         Confirmar senha
       </label>
 
-      <input
-        type="password"
-        id="cadastro_confirmar_senha"
-        minlength="8"
-        autocomplete="new-password"
-        placeholder="Digite a senha novamente"
-      >
+      <div class="campo-senha-visivel">
+        <input
+          type="password"
+          id="cadastro_confirmar_senha"
+          minlength="8"
+          autocomplete="new-password"
+          placeholder="Digite a senha novamente"
+        >
+        <button type="button" class="alternar-senha" aria-controls="cadastro_confirmar_senha" aria-pressed="false" aria-label="Visualizar confirmação da senha" title="Mostrar senha">
+          <svg class="icone-olho" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="icone-olho-fechado" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 3 18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.2A10.8 10.8 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3 3.8M6.5 6.5A17 17 0 0 0 2 12s3.5 7 10 7a10.8 10.8 0 0 0 4.5-1"/></svg>
+        </button>
+      </div>
 
       <span
         class="erro"

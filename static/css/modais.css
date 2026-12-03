@@ -1,0 +1,144 @@
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+body.modal-aberto {
+  overflow: hidden;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.modal-card {
+  width: min(760px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+
+  background: #ffffff;
+
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+}
+
+.modal-cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+
+  padding: 20px 22px;
+
+  border-bottom: 1px solid var(--borda);
+}
+
+.modal-cabecalho h3 {
+  font-size: 1.2rem;
+}
+
+.modal-cabecalho p {
+  margin-top: 4px;
+
+  color: var(--texto-secundario);
+  font-size: 0.85rem;
+}
+
+.botao-fechar-modal {
+  width: 35px;
+  height: 35px;
+
+  flex-shrink: 0;
+
+  color: var(--texto-secundario);
+  background: transparent;
+
+  border: 0;
+  border-radius: 6px;
+
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.botao-fechar-modal:hover {
+  color: var(--texto);
+  background: var(--cinza-claro);
+}
+
+.modal-conteudo {
+  padding: 22px;
+}
+
+
+/* =========================================================
+   DETALHES DA TRANSAÇÃO
+   ========================================================= */
+
+.detalhe-secao {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+
+  border-bottom: 1px solid var(--borda);
+}
+
+.detalhe-secao:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+.detalhe-secao h4 {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.detalhes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.detalhe-item {
+  padding: 12px;
+
+  background: var(--superficie-secundaria);
+  border: 1px solid var(--borda);
+  border-radius: 7px;
+}
+
+.detalhe-item span {
+  display: block;
+  margin-bottom: 3px;
+
+  color: var(--texto-secundario);
+  font-size: 0.77rem;
+}
+
+.detalhe-item strong {
+  display: block;
+  word-break: break-word;
+
+  font-size: 0.9rem;
+}
+
+.lista-motivos-detalhes {
+  padding-left: 20px;
+}
+
+.lista-motivos-detalhes li {
+  margin: 6px 0;
+  color: var(--texto-secundario);
+}
+
+

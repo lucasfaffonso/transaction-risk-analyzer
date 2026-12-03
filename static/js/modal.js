@@ -1,3 +1,4 @@
+import { definirDadoPrivado } from "./privacidade.js";
 import {
   $,
   formatarDocumento,
@@ -38,8 +39,11 @@ function criarItemDetalhe(
     "strong"
   );
 
-  conteudo.textContent =
-    valor ?? "-";
+  if (["Documento", "E-mail", "Telefone"].includes(rotulo)) {
+    definirDadoPrivado(conteudo, valor ?? "-");
+  } else {
+    conteudo.textContent = valor ?? "-";
+  }
 
 
   item.append(
